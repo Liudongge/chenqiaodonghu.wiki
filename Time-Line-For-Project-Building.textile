@@ -4,3 +4,4 @@
            Install tortoiseGit failed. Error code is 2503, waiting to be resolved. 
 **2017/05/22** Init vue.js project chenqiaodonghu by webpack. 
 **2017/05/25** Choose 'https://www.etq-amsterdam.com/' website as reference. And learn about vue.js project constructure create by webpack.
+**2017/06/10** 考虑寻找一个网站模型，拉下来全部仿写。但是有几点缺陷。1.时间花费太多：需要解读大多处代码，可能有太多无用功。2.侧重点偏差：网站定位是展示型，并且要使用vue框架，目前找的大多网站都是用jquery，尽量不想重复。 综上，暂时先用iview和element框架搭起结构，然后用其他插件完善效果。
